@@ -1,54 +1,49 @@
 # 👋 Hi, I'm Bikal Thapa
 
-### 💻 Computer Engineering Student | Full Stack Developer | Robotics Enthusiast
+### Computer Engineering Student | Full Stack Developer | Robotics Enthusiast
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=BE+Computer+Engineering+Student;Full+Stack+Web+Developer;Robotics+%26+Embedded+Systems+Enthusiast;Always+Learning%2C+Always+Building](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=22\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=600\&lines=BE+Computer+Engineering+Student;Full+Stack+Web+Developer;Robotics+%26+Embedded+Systems+Enthusiast;Always+Learning%2C+Always+Building)!" />
-\</p>
-
----
+I'm a first-semester **BE Computer Engineering student at Madan Bhandari College of Engineering, Nepal**. I enjoy building practical software applications, exploring robotics, and learning new technologies.
 
 ### 🚀 About Me
 
-- 🎓 BE Computer Engineering, First Semester
-- 🏫 Madan Bhandari College of Engineering
+- 🎓 BE Computer Engineering Student (First Semester)
 - 💻 Full Stack Web Developer
 - 🤖 Interested in Robotics, AI & Embedded Systems
-- 🌱 Currently exploring MERN Stack and Flutter
+- 🌱 Currently learning MERN Stack and Flutter
 - 🇳🇵 Based in Nepal
 
-### 🛠️ Technologies I Work With
+### 🛠️ Technologies
 
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=php,js,html,css,react,nodejs,express,mysql,flutter,arduino,git,github,cloudflare,bootstrap&perline=7](https://skillicons.dev/icons?i=php,js,html,css,react,nodejs,express,mysql,flutter,arduino,git,github,cloudflare,bootstrap\&perline=7)" />
-\</p>
+**Languages:** PHP, JavaScript, HTML, CSS, C
 
-### 🔥 What I'm Building
+**Frontend:** React, Bootstrap, jQuery
 
-- 🤖 **Mitho Ghar** – Smart Restaurant Management & WaiterBot
+**Backend:** Node.js, Express.js, PHP
+
+**Database:** MySQL
+
+**Tools & Platforms:** Git, GitHub, Arduino, ESP32, Cloudflare, Vercel
+
+### 📌 Projects
+
+- 🤖 **Mitho Ghar** – Smart Restaurant Management System & WaiterBot
 - 🏫 **School Management System** – Academic Management Platform
-- 🧠 **Quiz Platform** – Interactive Competition & Leaderboard System
-- ⚡ **Robotics Projects** – Exploring automation and embedded systems
+- 🧠 **Quiz Platform** – Online Quiz & Competition System
+- ⚡ **Robotics Projects** – Automation and Embedded Systems
 
 ### 📊 GitHub Stats
 
-\<p align="center">
-&#x20; \<img height="160" src="[https://github-readme-stats.vercel.app/api?username=bikalthapa&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=bikalthapa\&show_icons=true\&theme=tokyonight\&hide_border=true)" />
-&#x20; \<img height="160" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=bikalthapa&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=bikalthapa\&layout=compact\&theme=tokyonight\&hide_border=true)" />
-\</p>
-
-\<p align="center">
-&#x20; \<img src="[https://github-readme-streak-stats.herokuapp.com?user=bikalthapa&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com?user=bikalthapa\&theme=tokyonight\&hide_border=true)" />
-\</p>
-
----
+\<p align="center">   \<img height="160" src="[https://github-readme-stats.vercel.app/api?username=bikalthapa&show_icons=true&theme=default&hide_border=true](https://github-readme-stats.vercel.app/api?username=bikalthapa\&show_icons=true\&theme=default\&hide_border=true)" />   \<img height="160" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=bikalthapa&layout=compact&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=bikalthapa\&layout=compact\&hide_border=true)" /> \</p>
 
 ### 🌐 Connect With Me
 
-\<p align="center">   \<a href="[https://thapabikal.com.np](https://thapabikal.com.np)">Portfolio\</a> •   \<a href="[https://github.com/bikalthapa](https://github.com/bikalthapa)">GitHub\</a> •   \<a href="[https://linkedin.com/in/bikal-thapa-9b7636311](https://linkedin.com/in/bikal-thapa-9b7636311)">LinkedIn\</a> •   \<a href="mailto\:bikalt40\@gmail.com">Email\</a> \</p>
+- 🌍 Portfolio: [thapabikal.com.np](https://thapabikal.com.np)
+- 💻 GitHub: [@bikalthapa](https://github.com/bikalthapa)
+- 💼 LinkedIn: [Bikal Thapa](https://linkedin.com/in/bikal-thapa-9b7636311)
+- 📧 Email: [bikalt40@gmail.com](mailto\:bikalt40@gmail.com)
+- 📷 Instagram: [@bikuthapa2064](https://instagram.com/bikuthapa2064)
+- 🎥 YouTube: [@coderbiku](https://youtube.com/@coderbiku)
 
-\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=bikalthapa&label=Profile+Views&color=36BCF7&style=flat](https://komarev.com/ghpvc/?username=bikalthapa\&label=Profile+Views\&color=36BCF7\&style=flat)" /> \</p>
+---
 
-\<p align="center">
-&#x20; \<i>"Building ideas into reality, one project at a time."\</i> 🚀
-\</p>
+*"Building ideas into reality, one project at a time."* 🚀
