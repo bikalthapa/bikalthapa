@@ -14,33 +14,24 @@ I'm a first-semester **BE Computer Engineering student at Madan Bhandari College
 
 ### 🛠️ Technologies
 
-**Languages:** PHP, JavaScript, HTML, CSS, C
+- **Languages:** PHP, JavaScript, HTML, CSS, C
+- **Frontend:** React, Bootstrap, jQuery
+- **Backend:** Node.js, Express.js, PHP
+- **Database:** MySQL
+- **Tools:** Git, GitHub, Arduino, ESP32, Cloudflare, Vercel
 
-**Frontend:** React, Bootstrap, jQuery
-
-**Backend:** Node.js, Express.js, PHP
-
-**Database:** MySQL
-
-**Tools & Platforms:** Git, GitHub, Arduino, ESP32, Cloudflare, Vercel
-
-### 📌 Projects
+### 🚀 Current Projects
 
 - 🤖 **Mitho Ghar** – Smart Restaurant Management System & WaiterBot
 - 🏫 **School Management System** – Academic Management Platform
-- 🧠 **Quiz Platform** – Online Quiz & Competition System
-- ⚡ **Robotics Projects** – Automation and Embedded Systems
-
-### 📊 GitHub Stats
-
-\<p align="center">   \<img height="160" src="[https://github-readme-stats.vercel.app/api?username=bikalthapa&show_icons=true&theme=default&hide_border=true](https://github-readme-stats.vercel.app/api?username=bikalthapa\&show_icons=true\&theme=default\&hide_border=true)" />   \<img height="160" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=bikalthapa&layout=compact&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=bikalthapa\&layout=compact\&hide_border=true)" /> \</p>
+- ⚡ **Robotics** – Automation and Embedded Systems
 
 ### 🌐 Connect With Me
 
 - 🌍 Portfolio: [thapabikal.com.np](https://thapabikal.com.np)
 - 💻 GitHub: [@bikalthapa](https://github.com/bikalthapa)
 - 💼 LinkedIn: [Bikal Thapa](https://linkedin.com/in/bikal-thapa-9b7636311)
-- 📧 Email: [bikalt40@gmail.com](mailto\:bikalt40@gmail.com)
+- 📧 Email: [bikalt40@gmail.com](mailto:bikalt40@gmail.com)
 - 📷 Instagram: [@bikuthapa2064](https://instagram.com/bikuthapa2064)
 - 🎥 YouTube: [@coderbiku](https://youtube.com/@coderbiku)
 
